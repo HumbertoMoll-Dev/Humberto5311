@@ -34,3 +34,10 @@ Asynchronous runtime execution pipeline for real-time graphics and compute proce
 
 ---
 "Abstraction is the enemy of performance. We code directly on the metal."
+
+
+
+
+
+Obs: I switched accounts, please help me with the new account. Here's the GitHub account : @HumbertoMoll-Dev
+
